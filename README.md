@@ -8,10 +8,19 @@ This demo runs inference with trained Pix2Pix models for the Cityscapes image-to
 - A trained checkpoint in `models/`
 - The demo script: `infer.py`
 
-Install Git LFS so you can download the models from the repository
+Install Git LFS before running `git pull` so the model files are downloaded
+correctly from the repository:
 
 ```powershell
 git lfs install
+```
+
+If you already ran `git pull` before installing Git LFS, install it and then
+download the LFS-managed model files:
+
+```powershell
+git lfs install
+git lfs pull
 ```
 
 Install the required Python packages:
